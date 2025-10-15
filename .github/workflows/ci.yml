@@ -24,7 +24,8 @@ jobs:
     strategy:
       matrix:
         # Liste des versions de Node.js à tester
-        node-version: [16.x, 18.x, 20.x]
+        # Note: Jest 30.x nécessite Node.js 18.x minimum
+        node-version: [18.x, 20.x]
     
     # Étapes du job (exécutées séquentiellement)
     steps:

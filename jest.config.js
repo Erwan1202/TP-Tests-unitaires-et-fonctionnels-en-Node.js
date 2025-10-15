@@ -1,6 +1,8 @@
 /**
  * Configuration Jest pour les tests unitaires
  * Jest est un framework de test JavaScript développé par Facebook
+ * 
+ * Note: Jest 30.x nécessite Node.js 18.x ou supérieur
  */
 module.exports = {
   // Définit l'environnement d'exécution des tests (node pour du JavaScript backend)
@@ -27,5 +29,8 @@ module.exports = {
   ],
   
   // Mode verbeux : affiche plus de détails sur l'exécution des tests
-  verbose: true
+  verbose: true,
+  
+  // Désactive le parallélisme pour éviter les problèmes de compatibilité
+  maxWorkers: 1
 };
