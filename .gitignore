@@ -1,0 +1,14 @@
+# Fichier .gitignore
+# Liste les fichiers et dossiers à ignorer par Git (ne pas versionner)
+
+# Dossier node_modules contenant toutes les dépendances npm
+# Ne pas versionner car très volumineux et régénérable avec npm install
+node_modules/
+
+# Fichier .env contenant les variables d'environnement et secrets
+# Ne jamais versionner pour des raisons de sécurité
+.env
+
+# Dossier coverage contenant les rapports de couverture de tests
+# Régénérable avec npm test -- --coverage
+coverage/
